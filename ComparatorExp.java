@@ -32,8 +32,7 @@ public class ComparatorExp {
         Employee e2 = new Employee("Haris", "Qamar");
         Employee e3 = new Employee("Sachin", "Gautam");
 
-        TreeSet<Employee> ts =
-                new TreeSet<Employee>(new FirstNameComperator());
+        TreeSet<Employee> ts = new TreeSet<Employee>(new FirstNameComperator());
 
         ts.add(e1);
         ts.add(e2);
