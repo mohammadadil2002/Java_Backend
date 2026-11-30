@@ -2,10 +2,6 @@ import java.util.List;
 import java.util.stream.Collectors;
 import java.util.Arrays;
 
-
-
-
-
 public class StreamAPIExp {
     public static void main(String args[]){
 
